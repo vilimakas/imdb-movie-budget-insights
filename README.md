@@ -34,8 +34,6 @@ Dataset description:
 - Includes:
   - ratings
   - budgets
-  - s
-  - metadata
   - awards
   - financial fields
 
@@ -67,7 +65,6 @@ Process:
 Python scripts available in:
 
 [`python/`](python/)
-
 
 
 ---
